@@ -1,5 +1,5 @@
 {
-  "last_retrain": "2026-12-01T19:02:49.006978",
+  "last_retrain": "2026-12-03T00:49:22.906088",
   "train_rows": 33739,
   "val_rows": 5955,
   "xgboost_mape": 7.8703,
