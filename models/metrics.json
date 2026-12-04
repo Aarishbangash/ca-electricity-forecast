@@ -1,8 +1,8 @@
 {
-  "last_retrain": "2026-12-03T00:49:22.906088",
-  "train_rows": 33739,
-  "val_rows": 5955,
-  "xgboost_mape": 7.8703,
-  "data_from": "2021-12-01",
-  "data_to": "2026-11-30"
+  "last_retrain": "2026-12-04T03:03:02.019465",
+  "train_rows": 33705,
+  "val_rows": 5948,
+  "xgboost_mape": 7.8757,
+  "data_from": "2021-12-03",
+  "data_to": "2026-12-03"
 }
